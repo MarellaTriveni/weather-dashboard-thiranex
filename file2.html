@@ -1,0 +1,73 @@
+Advanced CSS3 & Responsive Architecture - Submission
+
+Project Title: Responsive Portfolio Website
+
+Features Implemented:
+• CSS Grid for page layouts
+• Flexbox for navigation and component alignment
+• Mobile-first responsive design
+• Media queries for mobile, tablet and desktop
+• CSS Variables for Light/Dark Theme
+• Smooth hover effects and transitions
+
+Sample CSS:
+
+:root{
+ --bg:#ffffff;
+ --text:#222222;
+ --primary:#2563eb;
+}
+
+[data-theme="dark"]{
+ --bg:#1a1a1a;
+ --text:#ffffff;
+}
+
+body{
+ background:var(--bg);
+ color:var(--text);
+ margin:0;
+ font-family:Arial,sans-serif;
+}
+
+.container{
+ display:grid;
+ grid-template-columns:1fr;
+ gap:20px;
+ padding:20px;
+}
+
+nav{
+ display:flex;
+ justify-content:center;
+ gap:20px;
+ background:var(--primary);
+ padding:15px;
+}
+
+.card{
+ padding:20px;
+ border-radius:10px;
+ box-shadow:0 2px 8px rgba(0,0,0,.1);
+ transition:0.3s;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+}
+
+@media (min-width:768px){
+ .container{
+   grid-template-columns:1fr 1fr;
+ }
+}
+
+@media (min-width:1024px){
+ .container{
+   grid-template-columns:1fr 1fr 1fr;
+ }
+}
+
+Expected Outcome:
+A fully responsive portfolio website that adapts to mobile, tablet, and desktop screens using modern CSS3 techniques.
+
