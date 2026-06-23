@@ -1,0 +1,76 @@
+HTML5 Semantic Structure & Accessibility - Portfolio Project
+
+Folder Structure:
+portfolio/
+├── index.html
+├── about.html
+├── skills.html
+├── projects.html
+├── contact.html
+└── style.css
+
+INDEX.HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal Portfolio Website">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>My Portfolio</h1>
+<nav aria-label="Main Navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<section>
+<h2>Welcome</h2>
+<p>This is my portfolio website.</p>
+</section>
+</main>
+<footer>
+<p>© 2026 My Portfolio</p>
+</footer>
+</body>
+</html>
+
+ABOUT.HTML
+Use same header/footer and add:
+<section><h2>About Me</h2><p>Student and aspiring web developer.</p></section>
+
+SKILLS.HTML
+<section><h2>Skills</h2><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></section>
+
+PROJECTS.HTML
+<section><h2>Projects</h2><article><h3>Portfolio Website</h3><p>Semantic HTML5 project.</p></article></section>
+
+CONTACT.HTML
+<section>
+<h2>Contact</h2>
+<form>
+<label for="name">Name</label>
+<input id="name" type="text" required>
+<label for="email">Email</label>
+<input id="email" type="email" required>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+STYLE.CSS
+
+body{font-family:Arial,sans-serif;margin:0;padding:0;}
+header,footer{background:#333;color:white;padding:15px;text-align:center;}
+nav a{color:white;margin:10px;text-decoration:none;}
+main{padding:20px;}
+form{display:flex;flex-direction:column;width:300px;}
+input,button{margin:5px 0;padding:8px;}
+
